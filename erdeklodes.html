@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapcsolat - ElectroMove Hungary</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .contact-page{
+            max-width:700px;
+            margin:50px auto;
+            padding:30px;
+            background:white;
+            border-radius:20px;
+            box-shadow:0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .contact-page h2{
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        .contact-form{
+            display:flex;
+            flex-direction:column;
+            gap:15px;
+        }
+
+        .contact-form input,
+        .contact-form textarea{
+            padding:15px;
+            border:1px solid #ccc;
+            border-radius:10px;
+            font-size:16px;
+        }
+
+        .contact-form textarea{
+            min-height:180px;
+            resize:vertical;
+        }
+
+        .contact-form button{
+            background:#00c853;
+            color:white;
+            border:none;
+            padding:15px;
+            border-radius:10px;
+            cursor:pointer;
+            font-size:18px;
+            font-weight:bold;
+        }
+
+        .contact-form button:hover{
+            opacity:0.9;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ElectroMove Hungary</h1>
+    <p>Kapcsolat és érdeklődés</p>
+</header>
+
+<section class="contact-page">
+
+    <h2>Írj nekünk!</h2>
+
+    <form
+        action="mailto:electromovehungary@gmail.com"
+        method="post"
+        enctype="text/plain"
+        class="contact-form"
+    >
+
+        <input
+            type="text"
+            name="nev"
+            placeholder="Neved"
+            required
+        >
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Email címed"
+            required
+        >
+
+        <textarea
+            name="uzenet"
+            placeholder="Írd ide az üzeneted..."
+            required
+        ></textarea>
+
+        <button >
+            Üzenet küldése
+        </button>
+
+    </form>
+
+</section>
+
+<footer>
+    © 2026 ElectroMove Hungary
+</footer>
+
+</body>
+</html>
